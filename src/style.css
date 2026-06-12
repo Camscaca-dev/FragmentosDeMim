@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#fundo {
+  width: 100vw;
+  min-height: 100vh;
+
+  background: #f2c5ef;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.5s;
+
+  padding: 20px;
+}
+
+h1 {
+  margin-top: 30px;
+
+  color: #b04fa4;
+
+  text-align: center;
+}
+
+#emojis {
+
+  margin-top: 30px;
+
+  width: min(900px, 90%);
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(120px, 1fr));
+
+  gap: 15px;
+}
+
+.botao {
+  font-size: 32px;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.botao:hover {
+  transform: scale(1.08);
+}
+
+
+.feliz {
+  background: #FFE066;
+}
+
+.triste {
+  background: #A2D2FF;
+}
+
+.raiva {
+  background: #FF8A80;
+}
+
+.medo {
+  background: #D8C3FF;
+}
+
+#mensagem {
+  margin-top: 40px;
+  width: min(700px, 90%);
+  min-height: 120px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 22px;
+  color: #444;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#maisFrases {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #b04fa4;
+  color: white;
+  font-size: 16px;
+  display: none;
+}
+
+#maisFrases:hover {
+  opacity: 0.9;
+}
