@@ -16,6 +16,12 @@ Client-side web dashboard for organizing daily tasks, weighted study grades, Pom
 ](https://camscaca-dev.github.io/FragmentosDeMim
 )
 
+🔗 **Documentation in portuguese:** [here
+](https://github.com/Camscaca-dev/VidaFacil/blob/main/Documenta%C3%A7%C3%A3o%20de%20Projeto%20-%20Vida%20F%C3%A1cil%20(PT).pdf)
+
+🔗 **Documentation in english:** [here
+](https://github.com/Camscaca-dev/VidaFacil/blob/main/Project%20Documentation%20-%20Vida%20F%C3%A1cil%20(EN).pdf)
+
 ## 📖 About
 **Fragments of Me** is a small, comforting web app for emotional check-ins. Choose the emoji that best matches how you feel (happy, sad, angry or afraid) and the whole screen shifts to a matching color while a kind, encouraging phrase appears. Need more words? One click brings a new phrase.
 
