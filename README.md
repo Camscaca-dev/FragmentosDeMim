@@ -8,6 +8,12 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" />
 </p>
 
+# VidaFacil — Personal Task, Study, Pomodoro, Finance & Calendar Hub
+
+Client-side web dashboard for organizing daily tasks, weighted study grades, Pomodoro focus sessions, personal finances, and calendar events.
+
+🔗 **Live Demo:** [https://camscaca-dev.github.io/VidaFacil](https://camscaca-dev.github.io/VidaFacil)
+
 ## 📖 About
 **Fragments of Me** is a small, comforting web app for emotional check-ins. Choose the emoji that best matches how you feel (happy, sad, angry or afraid) and the whole screen shifts to a matching color while a kind, encouraging phrase appears. Need more words? One click brings a new phrase.
 
