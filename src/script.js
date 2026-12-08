@@ -1,46 +1,46 @@
 const emocoes = {
 
-    feliz: {
+    happy: {
         cor: "#FFE066",
         frases: [
-            "Seu sorriso ilumina mais do que imagina.",
-            "Aproveite este momento especial.",
-            "Hoje é um ótimo dia.",
-            "Você merece essa felicidade.",
-            "Continue espalhando alegria."
+            "Your smile shines brighter than you imagine.",
+            "Enjoy this special moment.",
+            "Today is a great day.",
+            "You deserve this happiness.",
+            "Keep spreading joy."
         ]
     },
 
-    triste: {
+    sad: {
         cor: "#A2D2FF",
         frases: [
-            "Dias difíceis também passam.",
-            "Tudo bem não estar bem.",
-            "Você merece carinho.",
-            "Respire fundo.",
-            "Cuide de si mesma."
+            "Hard days pass too.",
+            "It's okay not to be okay.",
+            "You deserve care.",
+            "Take a deep breath.",
+            "Take care of yourself."
         ]
     },
 
-    raiva: {
+    angry: {
         cor: "#FF8A80",
         frases: [
-            "A calma também é força.",
-            "Respire antes de agir.",
-            "Você consegue controlar esse momento.",
-            "Nem toda batalha vale a pena.",
-            "Dê um tempo para si."
+            "Calmness is strength too.",
+            "Breathe before acting.",
+            "You can handle this moment.",
+            "Not every battle is worth it.",
+            "Give yourself some time."
         ]
     },
 
-    medo: {
+    afraid: {
         cor: "#D8C3FF",
         frases: [
-            "Você é mais forte do que pensa.",
-            "Um passo de cada vez.",
-            "Confie em você.",
-            "A coragem nasce mesmo com medo.",
-            "Você consegue superar isso."
+            "You are stronger than you think.",
+            "One step at a time.",
+            "Trust yourself.",
+            "Courage grows even with fear.",
+            "You can get through this."
         ]
     }
 
