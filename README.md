@@ -17,7 +17,7 @@ Client-side web dashboard for organizing daily tasks, weighted study grades, Pom
 )
 
 🔗 **Documentation in portuguese:** [here
-](https://github.com/Camscaca-dev/VidaFacil/blob/main/Documenta%C3%A7%C3%A3o%20de%20Projeto%20-%20Vida%20F%C3%A1cil%20(PT).pdf)
+](https://github.com/Camscaca-dev/FragmentosDeMim/blob/master/Documenta%C3%A7%C3%A3o%20de%20Projeto%20-%20Fragmentos%20de%20Mim%20(PT).pdf)
 
 🔗 **Documentation in english:** [here
 ](https://github.com/Camscaca-dev/VidaFacil/blob/main/Project%20Documentation%20-%20Vida%20F%C3%A1cil%20(EN).pdf)
