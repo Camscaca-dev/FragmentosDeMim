@@ -48,4 +48,4 @@ FragmentosDeMim/
 - [ ] Add your own custom phrases
 
 ## 👩‍💻 Author
-**Camscaca-dev** · [GitHub](https://github.com/Camscaca-dev)
+**Camila Moreno da Silva** · [GitHub](https://github.com/Camscaca-dev)
